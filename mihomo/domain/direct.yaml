@@ -73,3 +73,8 @@ payload:
     - +.jianguoyun.com
     # ====== Cloudflare 安全/证书测试与验证探测 ======
     - +.cloudflarecaptcha.com
+    # ====== Dark Reader ======
+    - +.darkreader.org
+    # ====== Printfriendly ======
+    - +.printfriendly.com
+    
