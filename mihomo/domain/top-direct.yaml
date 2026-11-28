@@ -43,6 +43,9 @@ payload:
     - +.lencr.org
     - +.letsencrypt.com
     - +.letsencrypt.org
+    # ====== 华硕路由器及网络设备相关本地域名 ======
+    - dlcdnet.asus.com
+    - nw-dlcdnet.asus.com
     # ====== 罗技本地设备连接网页版 ======
     - +.logiwebconnect.com
     # ====== ImmTelecom 机场 ======
