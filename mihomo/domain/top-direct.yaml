@@ -48,6 +48,19 @@ payload:
     - nw-dlcdnet.asus.com
     # ====== 罗技本地设备连接网页版 ======
     - +.logiwebconnect.com
+    - +.logitech.fr
+    - +.logicoolg.com
+    - +.logitech.biz
+    - +.logitech.com
+    - +.logi.com
+    - +.logitech.io
+    - +.logitechg.com
+    - +.logitechg.fr
+    - +.worldsfastestgamer.net
+    - +.logicool.co.jp
+    - +.logitech.com.cn
+    - +.logitechg.com.cn
+    - +.logitechio.com.cn
     # ====== ImmTelecom 机场 ======
     - +.immtele.com
     - +.immtelecom.com
