@@ -7,6 +7,8 @@ payload:
     - +.craft.cloud
     - +.query.domains
     - +.tailwindcss.com
+    # ============ emoji ============
+    - +.emojiall.com
     # ============ 雷鲸小站-天翼云盘资源 ============
     - +.leijing.xyz
     # ============ BT之家 ============
