@@ -1,4 +1,9 @@
 payload:
+    # ============ 其他 ============
+    - +.oeo.li
+    # ============ CDN 平台 bunny.net ============
+    - +.bunny.net
+    - bunny-reddit.b-cdn.net
     # ============ IP 查询 ============
     - +.ip-api.com
     - +.geojs.io
@@ -12,11 +17,18 @@ payload:
     - +.justmysocks2.net
     - +.justmysocks3.net
     - +.justmysocks4.net
-    # ============ 其他 ============
-    - +.fontawesome.com
-    - +.gravatar.com
+    # ============ Imgur ============
     - +.imgur.com
-    - +.oeo.li
+    - +.imgur.io
+    - +.imgurinc.com
+    # ============ Fontawesome ============
+    - +.fontawesome.com
+    - +.fortawesome.com
+    # ============ 全球通用头像识别服务 ============
+    - +.gravatar.com
+    # ============ Fonts ============
+    - +.fonts.com
+    - +.fonts.net
     # ============ IMDB ============
     - +.imdb
     - +.boxofficemojo.com
