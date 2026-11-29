@@ -187,3 +187,12 @@ payload:
     - +.duckduckgo.com.tw
     - +.duckduckgo.com.mx
     - +.duckduckgo.co.uk
+    # ============ Shopify ============
+    - +.myshopify.com
+    - +.shop.app
+    - +.shopify.com
+    - +.shopify.dev
+    - +.shopifycdn.com
+    - +.shopifycloud.com
+    - +.shopifystatus.com
+    - +.shopifysvc.com
