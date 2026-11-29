@@ -1,5 +1,5 @@
 payload:
-    # ==========其他 ==========
+    # ========== 其他 ==========
     - +.bigjpg.com
     - +.yiterm.com
     - +.sordum.org
@@ -67,3 +67,6 @@ payload:
     - +.umtrack.com
     - +.uyunad.com
     - +.whalecloud.com
+    # ========== Bootstrap 中文网 ==========
+    - +.bootcss.com
+    - +.bootcdn.net
