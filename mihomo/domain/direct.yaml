@@ -61,3 +61,5 @@ payload:
     - +.subhd.tv
     # ====== Rakko Tools======
     - +.rakko.tools
+    # ====== JavaScript 工具库======
+    - +.jquery.com
