@@ -14,6 +14,9 @@ payload:
     - +.statuspage.io
     # ============ Emby ============
     - +.emby.media
+    - +.mb3admin.com
+    - +.embydata.com
+    - +.emby.tv
     # ============ Contentful ============
     - +.contentful.com
     - +.ctfassets.net
