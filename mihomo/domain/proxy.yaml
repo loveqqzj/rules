@@ -13,6 +13,8 @@ payload:
     - +.pendo.io
     - +.statuspage.io
     - +.cloudfront.net
+    # ============ Emby ============
+    - +.emby.media
     # ============ Contentful ============
     - +.contentful.com
     - +.ctfassets.net
@@ -236,3 +238,12 @@ payload:
     - +.driverpack.io
     # ============ 微软应用商店下载 ============
     - +.store.rg-adguard.net
+    # ============ Stripe ============
+    - +.link.com
+    - +.stripe-terminal-local-reader.net
+    - +.stripe.com
+    - +.stripe.dev
+    - +.stripe.events
+    - +.stripe.global
+    - +.stripe.network
+    - +.stripecdn.com
