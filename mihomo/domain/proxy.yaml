@@ -196,3 +196,5 @@ payload:
     - +.shopifycloud.com
     - +.shopifystatus.com
     - +.shopifysvc.com
+    # ============ Unraid ============
+    - +.unraid.net
