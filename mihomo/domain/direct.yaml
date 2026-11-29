@@ -1,33 +1,6 @@
 payload:
     # ========== 导航 ==========
     - +.dama.lu
-    # ========== 115网盘 ==========
-    - +.115.com
-    - +.115cdn.com
-    - +.115cdn.net
-    - +.115cloud.cn
-    - +.115cloud.com
-    - +.115cloud.net
-    - +.115img.com
-    - +.115meta.com
-    - +.115vod.com
-    - +.116cd.cn
-    - +.116cd.com
-    - +.116cd.net
-    - +.anxia.com
-    - +.sq.cc
-    # ========== 阿里云盘 ==========
-    - +.alipan.com
-    - +.aliyundrive.cloud
-    - +.aliyundrive.com
-    - +.aliyundrive.net
-    # ========== 哔哩哔哩 ==========
-    - +.bilibili.com
-    - +.bilivideo.com
-    - +.hdslb.com
-    # ========== DeepSeek ===========
-    - +.deepseek.com
-    - +.deepseeksvc.com
     # ========== DDNS ==========
     - +.asuscomm.com
     - +.myqnapcloud.com
@@ -39,13 +12,11 @@ payload:
     # ========== Cloudflare ==========
     - +.pages.dev
     - +.nodewarden.win
-    # ====== Let's Encrypt ======
-    - +.lencr.org
-    - +.letsencrypt.com
-    - +.letsencrypt.org
     # ====== 华硕路由器及网络设备相关本地域名 ======
     - dlcdnet.asus.com
     - nw-dlcdnet.asus.com
+    # ====== Cloudflare 安全/证书测试与验证探测 ======
+    - +.cloudflarecaptcha.com
     # ====== 罗技 ======
     - +.logiwebconnect.com
     - +.logitech.fr
@@ -61,6 +32,10 @@ payload:
     - +.logitech.com.cn
     - +.logitechg.com.cn
     - +.logitechio.com.cn
+    # ====== Let's Encrypt ======
+    - +.lencr.org
+    - +.letsencrypt.com
+    - +.letsencrypt.org
     # ====== ImmTelecom 机场 ======
     - +.immtele.com
     - +.immtelecom.com
@@ -69,12 +44,16 @@ payload:
     - +.koofr.eu
     # ====== Joplin ======
     - +.joplinapp.org
-    # ====== 坚果云 ======
-    - +.jianguoyun.com
-    # ====== Cloudflare 安全/证书测试与验证探测 ======
-    - +.cloudflarecaptcha.com
     # ====== Dark Reader ======
     - +.darkreader.org
     # ====== Printfriendly ======
     - +.printfriendly.com
-    
+    # ====== 威联通 ======
+    - +.myqnapcloud.cn
+    - +.qlinkto.cn
+    - +.qnap.com.cn
+    # ====== 华硕 ======
+    - +.asus.com.cn
+    - +.asus.com
+    - +.asuscloud.com
+    - +.asuswebstorage.com
