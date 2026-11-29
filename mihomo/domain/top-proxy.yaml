@@ -6,6 +6,10 @@ payload:
     - +.xbox.live.com
     # ============ Cloudflare ============
     - +.workers.dev
+    # ============ 海外网络基础服务 ============
+    - +.cloudfront.net
+    - +.fastly.net
+    - +.hcaptcha.com
     # ============ Apple设备测试文件下载 ============
     - +.betaprofiles.dev
     # ============ 土耳其礼品卡购买网站 ============
