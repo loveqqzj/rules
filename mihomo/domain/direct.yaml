@@ -20,11 +20,10 @@ payload:
     # ====== Printfriendly ======
     - +.printfriendly.com
     # ====== 威联通 ======
-    - +.myqnapcloud.cn
-    - +.qlinkto.cn
-    - +.qnap.com.cn
+    - +.qlink.to
+    - +.qnap.com
+    - +.qnapsupport.net
     # ====== 华硕 ======
-    - +.asus.com.cn
     - +.asus.com
     - +.asuscloud.com
     - +.asuswebstorage.com
