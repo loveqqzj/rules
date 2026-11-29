@@ -15,5 +15,3 @@ payload:
     - nw-dlcdnet.asus.com
     # ====== 罗技本地设备连接网页版 ======
     - +.logiwebconnect.com
-    # ====== Cloudflare 安全/证书测试与验证探测 ======
-    - +.cloudflarecaptcha.com
