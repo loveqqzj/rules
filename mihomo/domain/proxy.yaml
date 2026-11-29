@@ -5,6 +5,8 @@ payload:
     - +.typekit.net
     - +.beehiiv.com
     - +.craft.cloud
+    - +.query.domains
+    - +.tailwindcss.com
     # ============ 雷鲸小站-天翼云盘资源 ============
     - +.leijing.xyz
     # ============ BT之家 ============
@@ -202,3 +204,16 @@ payload:
     - +.shopifysvc.com
     # ============ Unraid ============
     - +.unraid.net
+    # ============ icon-icons ============
+    - +.icon-icons.com
+    # ============ Iconfinder ============
+    - +.flaticon.com
+    - +.magnific.com
+    - +.iconfinder.com
+    - +.freepik.com
+    # ============ Favicon ============
+    - +.favicon.im
+    # ============ Simple Icons ============
+    - +.simpleicons.org
+    # ============ Photoroom ============
+    - +.photoroom.com
