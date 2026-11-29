@@ -1,6 +1,4 @@
 payload:
-    # ========== 域名注册商，网站托管（虚拟主机）与建站服务提供商 ==========
-    - +.godaddy.com
     # ============ IP 查询 ============
     - +.ip-api.com
     - +.geojs.io
@@ -58,3 +56,9 @@ payload:
     - +.edge4k.com
     - +.daumcdn.net
     - +.daum.net
+    # ========== 域名注册商，网站托管（虚拟主机）与建站服务提供商 ==========
+    - +.godaddy
+    - +.godaddy.com
+    - +.godaddy.net
+    - +.wsimg.com
+    - +.x.co
