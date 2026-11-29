@@ -103,7 +103,9 @@ payload:
     - +.justmysocks2.net
     - +.justmysocks3.net
     - +.justmysocks4.net
-    # ============ Imgur ============
+    # ============ 16 图床 ============
+    111666.best
+    # ============ Imgur 图床 ============
     - +.imgur.com
     - +.imgur.io
     - +.imgurinc.com
