@@ -246,3 +246,13 @@ payload:
     - +.stripe.global
     - +.stripe.network
     - +.stripecdn.com
+    # ============ 罗技 ============
+    - +.logitech.fr
+    - +.logicoolg.com
+    - +.logitech.biz
+    - +.logitech.com
+    - +.logi.com
+    - +.logitech.io
+    - +.logitechg.com
+    - +.logitechg.fr
+    - +.worldsfastestgamer.net
