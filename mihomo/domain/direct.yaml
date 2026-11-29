@@ -1,24 +1,7 @@
 payload:
     # ========== 导航 ==========
     - +.dama.lu
-    # ========== DDNS ==========
-    - +.asuscomm.com
-    - +.myqnapcloud.com
-    - +.mycloudnas.com
-    # ========== Github 加速 ==========
-    - +.gh-proxy.org
-    - +.gh-proxy.com
-    - +.cdn.jsdelivr.net
-    # ========== Cloudflare ==========
-    - +.pages.dev
-    - +.nodewarden.win
-    # ====== 华硕路由器及网络设备相关本地域名 ======
-    - dlcdnet.asus.com
-    - nw-dlcdnet.asus.com
-    # ====== Cloudflare 安全/证书测试与验证探测 ======
-    - +.cloudflarecaptcha.com
     # ====== 罗技 ======
-    - +.logiwebconnect.com
     - +.logitech.fr
     - +.logicoolg.com
     - +.logitech.biz
