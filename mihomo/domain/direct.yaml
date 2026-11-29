@@ -2,8 +2,7 @@ payload:
     # ==========其他 ==========
     - +.bigjpg.com
     - +.yiterm.com
-    # ==========IMGDD ==========
-    - +.imgdd.com
+    - +.sordum.org
     # ========== 导航 ==========
     - +.dama.lu
     # ====== 罗技 ======
@@ -45,15 +44,6 @@ payload:
     - +.asus.com
     - +.asuscloud.com
     - +.asuswebstorage.com
-    # ====== 友盟中文网站统计分析平台 ======
-    - +.cnzz.com
-    - +.mobmore.com
-    - +.puata.info
-    - +.shujupie.com
-    - +.umsns.com
-    - +.umtrack.com
-    - +.uyunad.com
-    - +.whalecloud.com
     # ====== 羊刀仙的部落Blog ======
     - +.ydxian.xyz
     # ====== Metowolf 博客 ======
@@ -66,3 +56,14 @@ payload:
     - +.rakko.tools
     # ====== JavaScript 工具库======
     - +.jquery.com
+    # ==========IMGDD ==========
+    - +.imgdd.com
+    # ====== 友盟中文网站统计分析平台 ======
+    - +.cnzz.com
+    - +.mobmore.com
+    - +.puata.info
+    - +.shujupie.com
+    - +.umsns.com
+    - +.umtrack.com
+    - +.uyunad.com
+    - +.whalecloud.com
