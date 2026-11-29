@@ -222,3 +222,5 @@ payload:
     - +.simpleicons.org
     # ============ Photoroom ============
     - +.photoroom.com
+    # ============ Reverso Context 翻译 ============
+    - +.reverso.net
