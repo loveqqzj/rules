@@ -12,11 +12,6 @@ payload:
     - +.herokuapp.com
     - +.pendo.io
     - +.statuspage.io
-    # ============ Emby ============
-    - +.emby.media
-    - +.mb3admin.com
-    - +.embydata.com
-    - +.emby.tv
     # ============ Contentful ============
     - +.contentful.com
     - +.ctfassets.net
