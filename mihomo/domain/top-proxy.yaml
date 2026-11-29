@@ -6,3 +6,11 @@ payload:
     - +.xbox.live.com
     # ============ Cloudflare ============
     - +.workers.dev
+    # ============ Apple设备测试文件下载 ============
+    - +.betaprofiles.dev
+    # ============ 土耳其礼品卡购买网站 ============
+    - +.turgame.com
+    - +.oyunfor.com
+    - +.seagm.com
+    - +.seagmcdn.com
+    - +.mtcgame.com
