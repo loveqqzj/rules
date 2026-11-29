@@ -10,6 +10,11 @@ payload:
     - +.cloudfront.net
     - +.fastly.net
     - +.hcaptcha.com
+    # ============ Emby ============
+    - +.emby.media
+    - +.mb3admin.com
+    - +.embydata.com
+    - +.emby.tv
     # ============ Apple设备测试文件下载 ============
     - +.betaprofiles.dev
     # ============ 土耳其礼品卡购买网站 ============
