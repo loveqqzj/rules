@@ -7,10 +7,15 @@ payload:
     - +.craft.cloud
     - +.query.domains
     - +.tailwindcss.com
-    - +.betaprofiles.dev
     - +.trustpilot.com
     - +.unpkg.com
     - +.herokuapp.com
+    - +.pendo.io
+    - +.statuspage.io
+    - +.cloudfront.net
+    # ============ Contentful ============
+    - +.contentful.com
+    - +.ctfassets.net
     # ============ emoji ============
     - +.emojiall.com
     # ============ 雷鲸小站-天翼云盘资源 ============
