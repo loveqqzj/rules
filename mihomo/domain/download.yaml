@@ -53,3 +53,7 @@ payload:
     # ====== 国外网盘类 ======
     - +.pixeldrain.com
     - +.katfile.com
+    # ====== Twitter Video Downloader ======
+    - +.twdown.net
+    # ====== PornHub Video Downloader ======
+    - +.tubeoffline.com
