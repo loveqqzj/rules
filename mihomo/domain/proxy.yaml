@@ -10,6 +10,7 @@ payload:
     - +.betaprofiles.dev
     - +.trustpilot.com
     - +.unpkg.com
+    - +.herokuapp.com
     # ============ emoji ============
     - +.emojiall.com
     # ============ 雷鲸小站-天翼云盘资源 ============
@@ -58,6 +59,8 @@ payload:
     # ============ Hostloc ============
     - +.hostloc.com
     - +.hostloc.net
+    # ============ My Digital Life 论坛 ============
+    - +.mydigitallife.net
     # ============ Reddit ============
     - +.redd.it
     - +.reddit.com
@@ -224,3 +227,7 @@ payload:
     - +.photoroom.com
     # ============ Reverso Context 翻译 ============
     - +.reverso.net
+    # ============ DriverPack ============
+    - +.driverpack.io
+    # ============ 微软应用商店下载 ============
+    - +.store.rg-adguard.net
