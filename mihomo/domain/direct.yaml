@@ -3,6 +3,7 @@ payload:
     - +.bigjpg.com
     - +.yiterm.com
     - +.sordum.org
+    - +.digicert.com
     # ====== Let's Encrypt ======
     - +.lencr.org
     - +.letsencrypt.com
