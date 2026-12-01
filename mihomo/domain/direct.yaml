@@ -83,3 +83,5 @@ payload:
     - +.globalsign.com
     - +.globalsigncdn.com
     - cdn.globalsigncdn.com.cdn.cloudflare.net
+    # ============ 时代英语报 ============
+    - +.aibaokan.com
