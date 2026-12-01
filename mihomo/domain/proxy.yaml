@@ -12,6 +12,17 @@ payload:
     - +.herokuapp.com
     - +.pendo.io
     - +.statuspage.io
+    # ============ 中心化云算力与存储域名 ============
+    - +.aleph.cloud
+    - +.akash.network
+    - +.arweave.net
+    - +.fleek.xyz
+    - +.filecoin.io
+    - +.web3.storage
+    - +.renderfoundation.com
+    - +.rendernetwork.com
+    - +.pinata.cloud
+    - +.mypinata.cloud
     # ============ Contentful ============
     - +.contentful.com
     - +.ctfassets.net
