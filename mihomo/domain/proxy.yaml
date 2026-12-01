@@ -291,3 +291,7 @@ payload:
     - +.logitechg.com
     - +.logitechg.fr
     - +.worldsfastestgamer.net
+    # ============ PC 硬件综合工具和资讯站点 ============
+    - +.pc-builds.com
+    # ============ IGDB 互联网游戏数据库 ============
+    - +.igdb.com
