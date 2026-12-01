@@ -54,3 +54,5 @@ payload:
     # ========== Bootstrap 中文网 ==========
     - +.bootcss.com
     - +.bootcdn.net
+    # ========== 小众软件论坛 ==========
+    - +.appinn.net
