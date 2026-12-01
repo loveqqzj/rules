@@ -94,6 +94,7 @@ payload:
     - +.tampermonkey.net
     - +.sleazyfork.org
     - +.greasyfork.org
+    - greasyfork.s3.us-east-2.amazonaws.com
     # ============ Just My Socks ============
     - +.justmysocks.net
     - +.justmysocks1.net
