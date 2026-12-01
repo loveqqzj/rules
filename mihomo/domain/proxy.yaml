@@ -12,6 +12,8 @@ payload:
     - +.herokuapp.com
     - +.pendo.io
     - +.statuspage.io
+    - +.errortrace.dev
+    - +.onelogin.com
     # ============ 中心化云算力与存储域名 ============
     - +.aleph.cloud
     - +.akash.network
