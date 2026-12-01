@@ -4,6 +4,8 @@ payload:
     - +.yiterm.com
     - +.sordum.org
     - +.digicert.com
+    - +.inn-studio.com
+    - +.geekzu.org
     # ====== Let's Encrypt ======
     - +.lencr.org
     - +.letsencrypt.com
