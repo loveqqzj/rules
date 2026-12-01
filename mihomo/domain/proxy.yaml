@@ -51,8 +51,13 @@ payload:
     # ============ Contentful ============
     - +.contentful.com
     - +.ctfassets.net
-    # ============ emoji ============
+    # ============ emojiall ============
     - +.emojiall.com
+    # ============ emojipedia ============
+    - +.emojipedia.org
+    - +.worldemojiawards.com
+    - +.worldemojiday.com
+    - +.xn--yt8h.la
     # ============ 雷鲸小站-天翼云盘资源 ============
     - +.leijing.xyz
     # ============ BT之家 ============
@@ -138,7 +143,7 @@ payload:
     - +.justmysocks3.net
     - +.justmysocks4.net
     # ============ 16 图床 ============
-    111666.best
+    - +.111666.best
     # ============ Imgur 图床 ============
     - +.imgur.com
     - +.imgur.io
