@@ -6,6 +6,14 @@ payload:
     - +.digicert.com
     - +.inn-studio.com
     - +.geekzu.org
+    # ============ emojiall ============
+    - +.emojiall.com
+    # ============ emojipedia ============
+    - +.emojipedia.org
+    - +.worldemojiawards.com
+    - +.worldemojiday.com
+    - +.xn--yt8h.la
+    - +.em-content.zobj.net
     # ====== Let's Encrypt ======
     - +.lencr.org
     - +.letsencrypt.com
@@ -30,6 +38,9 @@ payload:
     - +.asus.com
     - +.asuscloud.com
     - +.asuswebstorage.com
+    # ============ 殁漂遥 ============
+    - +.renwai.ren
+    - +.mpyit.com
     # ====== 羊刀仙的部落Blog ======
     - +.ydxian.xyz
     # ====== Metowolf 博客 ======
