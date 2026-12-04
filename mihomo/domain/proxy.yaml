@@ -295,3 +295,7 @@ payload:
     - +.pc-builds.com
     # ============ IGDB 互联网游戏数据库 ============
     - +.igdb.com
+    # ============ 波兰数字证书机构 Certum ============
+    - +.certum.pl
+    - +.ocsp-certum.com
+    - +.ocsp-responder.com
