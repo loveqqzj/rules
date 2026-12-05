@@ -100,3 +100,5 @@ payload:
     - +.aibaokan.com
     # ============ 阿里 ============
     - +.aliapp.org
+    # ============ IDM ============
+    - +.internetdownloadmanager.com
