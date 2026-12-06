@@ -15,6 +15,7 @@ payload:
     - +.errortrace.dev
     - +.onelogin.com
     - +.pcdn.co
+    - +.cloudflarecaptcha.com
     # ============ 中心化云算力与存储域名 ============
     - +.aleph.cloud
     - +.akash.network
