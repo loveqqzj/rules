@@ -312,3 +312,8 @@ payload:
     # ============ GitBook ============
     - +.gitbook.com
     - +.gitbook.io
+    # ============ Intercom ============
+    - +.intercom.com
+    - +.intercom.io
+    - +.intercomassets.com
+    - +.intercomcdn.com
