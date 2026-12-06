@@ -16,6 +16,10 @@ payload:
     - +.onelogin.com
     - +.pcdn.co
     - +.cloudflarecaptcha.com
+    - +.sectigo.com
+    # ============ OneNote 插件 ============
+    - +.getonetastic.com
+    - +.onemoreaddin.com
     # ============ 中心化云算力与存储域名 ============
     - +.aleph.cloud
     - +.akash.network
