@@ -6,6 +6,11 @@ payload:
     - +.digicert.com
     - +.inn-studio.com
     - +.geekzu.org
+    # ============ 论坛博客 ============
+    - +.osssr.com
+    - +.ypojie.com
+    - +.lsapk.com
+    - +.apprcn.com
     # ============ OpenList ============
     - +.oplist.org
     # ============ emojiall ============
@@ -105,8 +110,7 @@ payload:
     - +.aliapp.org
     # ============ IDM ============
     - +.internetdownloadmanager.com
-    # ============ 论讨博客 ============
-    - +.osssr.com
-    - +.ypojie.com
-    - +.lsapk.com
-    - +.apprcn.com
+    # ============ Bandisoft ============
+    - +.bandisoft.com
+    - +.bandisoft.app
+    - +.bandicam.com
