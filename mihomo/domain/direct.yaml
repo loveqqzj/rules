@@ -6,6 +6,8 @@ payload:
     - +.digicert.com
     - +.inn-studio.com
     - +.geekzu.org
+    # ============ OpenList ============
+    - +.oplist.org
     # ============ emojiall ============
     - +.emojiall.com
     # ============ emojipedia ============
