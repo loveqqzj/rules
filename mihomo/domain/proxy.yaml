@@ -143,6 +143,8 @@ payload:
     - +.imgur.com
     - +.imgur.io
     - +.imgurinc.com
+    # ============ 图床 ============
+    - +.imgbox.com
     # ============ Fontawesome ============
     - +.fontawesome.com
     - +.fortawesome.com
