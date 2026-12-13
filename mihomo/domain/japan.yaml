@@ -37,8 +37,6 @@ payload:
     - +.avbase.net
     - +.av-league.com
     - +.av-wiki.net
-    - +.fc2.com
-    - +.fc2db.com
     - +.prestige-av.com
     - +.mgstage.com
     - +.tokyo-hot.com
@@ -49,12 +47,16 @@ payload:
     - +.suruga-ya.jp
     - +.snva.jp
     - +.st-hatena.com
-    - +.minnano-av.com
-    - +.doujin567.com
+    - +.seesaawiki.jp
     - +.attackers.net
+    # ================= FC2 =================
+    - +.fc2.com
+    - +.fc2db.com
     - +.fc2cmadb.com
     - +.fc2ppvdb.com
-    - +.seesaawiki.jp
+    # ================= MinnanoAV =================
+    - +.minnano-av.com
+    - +.doujin567.com
     # ================= 网盘 =================
     - +.infinicloud.com
     # ================= 雅虎 =================
