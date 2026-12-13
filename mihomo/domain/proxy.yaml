@@ -321,3 +321,19 @@ payload:
     - +.intercom.io
     - +.intercomassets.com
     - +.intercomcdn.com
+    # ============ Wordpress ============
+    - +.videopress.com
+    - +.w.org
+    - +.wordcamp.org
+    - +.wordpress.com
+    - +.wordpress.net
+    - +.wordpress.org
+    - +.wordpress.tv
+    - +.wp-themes.com
+    - +.wp.com
+    - +.wpvip.com
+    # ============ Ionic Framework ============
+    - +.ionicframework.com
+    - +.ionic.io
+    - +.capacitorjs.com
+    - +.stenciljs.com
