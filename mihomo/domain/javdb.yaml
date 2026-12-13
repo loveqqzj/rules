@@ -64,6 +64,11 @@ payload:
     # ============ R18.dev 数据库 ============
     - +.r18.dev
     - cdn.counter.dev
-    # ============ Hstream 在线动画============
+    # ============ Hstream 在线动画 ============
     - +.hstream.moe
     - +.oppai-str.shoujo-h.org
+    # ============ FC2 ============
+    - +.fd2ppv.cc
+    - +.fc2cmadb.com
+    - +.fc2db.com
+    - +.fc2ppvdb.com
