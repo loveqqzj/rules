@@ -51,9 +51,6 @@ payload:
     - +.attackers.net
     # ================= FC2 =================
     - +.fc2.com
-    - +.fc2db.com
-    - +.fc2cmadb.com
-    - +.fc2ppvdb.com
     # ================= MinnanoAV =================
     - +.minnano-av.com
     - +.doujin567.com
