@@ -337,3 +337,5 @@ payload:
     - +.ionic.io
     - +.capacitorjs.com
     - +.stenciljs.com
+    # ====== Joplin ======
+    - +.joplinapp.org
