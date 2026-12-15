@@ -17,3 +17,7 @@ payload:
     - nw-dlcdnet.asus.com
     # ====== 罗技本地设备连接网页版 ======
     - +.logiwebconnect.com
+    # ====== Tailscale ======
+    - +.tailscale.com
+    - +.tailscale.io
+    - +.ts.net
