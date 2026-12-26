@@ -339,3 +339,5 @@ payload:
     - +.stenciljs.com
     # ====== Joplin ======
     - +.joplinapp.org
+    # ====== Rakko Tools======
+    - +.rakko.tools
