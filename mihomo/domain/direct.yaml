@@ -55,8 +55,6 @@ payload:
     # ====== 字幕网站 ======
     - +.zimuku.org
     - +.subhd.tv
-    # ====== Rakko Tools======
-    - +.rakko.tools
     # ====== JavaScript 工具库======
     - +.jquery.com
     # ==========图床 ==========
