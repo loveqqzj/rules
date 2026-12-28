@@ -21,6 +21,10 @@ payload:
     - +.ionicframework.com
     - +.zencdn.net
     - +.bootstrapcdn.com
+    # ============ Bandisoft ============
+    - +.bandisoft.com
+    - +.bandisoft.app
+    - +.bandicam.com
     # ============ OneNote 插件 ============
     - +.getonetastic.com
     - +.onemoreaddin.com
